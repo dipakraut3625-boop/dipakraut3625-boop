@@ -43,7 +43,7 @@
 
 ## 📫 Contact
 
-* 📧 [your-email@gmail.com](mailto:dipakraut3625@gmail.com)
+* 📧 [dipakraut3625@gmail.com](mailto:dipakraut3625@gmail.com)
 * 💼 LinkedIn: www.linkedin.com/in/dipak-raut-403211346
 
 ---
